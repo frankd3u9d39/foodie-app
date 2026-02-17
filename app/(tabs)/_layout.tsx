@@ -130,6 +130,8 @@ export default function TabLayout() {
             left: 20,
             right: 20,
             height: 70,
+            width:350,
+            marginLeft:5,
             backgroundColor: '#8B0000',
             borderRadius: 35,
             borderTopWidth: 0,
@@ -144,10 +146,11 @@ export default function TabLayout() {
           tabBarLabelStyle: {
             fontSize: 11,
             fontWeight: '600',
-            marginTop: 4,
+          
           },
           tabBarItemStyle: {
             paddingVertical: 5,
+              marginTop: -13,
           },
         }}>
         <Tabs.Screen
@@ -155,7 +158,7 @@ export default function TabLayout() {
           options={{
             title: 'Dashboard',
             tabBarIcon: ({ color, focused }) => (
-              <View className={`items-center justify-center ${focused ? 'bg-white/20' : ''} w-10 h-10 rounded-xl`}>
+              <View className={`items-center justify-center ${focused ? 'bg-white/20' : ''} w-10 h-10 rounded-xl`} >
                 <IconSymbol size={24} name="chart.bar.fill" color={color} />
               </View>
             ),
